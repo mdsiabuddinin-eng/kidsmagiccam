@@ -12,6 +12,12 @@ jobs:
     steps:
     - uses: actions/checkout@v4
 
+    - name: Unzip project files if zipped
+      run: |
+        if [ -f kids-magic-face-cam.zip ]; then
+          unzip -o kids-magic-face-cam.zip
+        fi
+
     - name: Set up JDK 17
       uses: actions/setup-java@v4
       with:
