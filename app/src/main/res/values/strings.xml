@@ -1,0 +1,15 @@
+<resources>
+    <string name="app_name">Kids Magic Face Cam</string>
+    <string name="switch_camera">Switch Camera</string>
+    <string name="take_photo">Take Magic Photo</string>
+    <string name="photo_saved">✨ Photo saved to Magic Cam gallery! 📸</string>
+    <string name="camera_permission_required">Magic Camera needs Camera permission to see your smiling face!</string>
+    <string name="grant_permission">Grant Permission</string>
+    <string name="filter_none">No Filter</string>
+    <string name="filter_bunny">Bunny Ears</string>
+    <string name="filter_monkey">Cute Monkey</string>
+    <string name="filter_ghost">Cartoon Ghost</string>
+    <string name="filter_crown">King Crown</string>
+    <string name="filter_sunglasses">Cool Glasses</string>
+    <string name="filter_lipstick">Cute Blush</string>
+</resources>

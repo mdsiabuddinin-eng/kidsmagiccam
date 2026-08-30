@@ -1,0 +1,6 @@
+{
+  "name": "Kids Magic Face Cam",
+  "description": "A fun and magical real-time face filter camera app for kids with ML Kit face tracking, colorful stickers, and photo capture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

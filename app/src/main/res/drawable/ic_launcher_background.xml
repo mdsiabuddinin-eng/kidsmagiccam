@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <path android:pathData="M0,0h108v108h-108z">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:angle="315"
+                android:endX="108"
+                android:endY="108"
+                android:startX="0"
+                android:startY="0"
+                android:type="linear">
+                <item android:color="#7C3AED" android:offset="0.0" />
+                <item android:color="#EC4899" android:offset="0.55" />
+                <item android:color="#F59E0B" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    <!-- Background star sparkles -->
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M24,20L26,26L32,28L26,30L24,36L22,30L16,28L22,26Z" />
+    <path
+        android:fillColor="#33FFFFFF"
+        android:pathData="M84,18L85.5,22.5L90,24L85.5,25.5L84,30L82.5,25.5L78,24L82.5,22.5Z" />
+    <path
+        android:fillColor="#22FFFFFF"
+        android:pathData="M88,78L89.5,82.5L94,84L89.5,85.5L88,90L86.5,85.5L82,84L86.5,82.5Z" />
+    <path
+        android:fillColor="#22FFFFFF"
+        android:pathData="M20,80L21.5,84.5L26,86L21.5,87.5L20,92L18.5,87.5L14,86L18.5,84.5Z" />
+</vector>
